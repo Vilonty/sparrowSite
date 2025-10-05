@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ru" class="dark-theme">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет - Моя семья – мой космос</title>
+    <link rel="stylesheet" href="../style/mainstyle.css">
+    <link rel="stylesheet" href="../style/dark-theme.css">
+    <link rel="stylesheet" href="../style/account.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Логотип -->
+                <div class="logo">
+                        <span>🌙</span>
+                    <span class="logo-text">Моя семья – мой космос</span>
+                </div>
+
+
+                <!-- Навигация -->
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="../index.html">Главная</a></li>
+                        <li><a href="registration.html">Регистрация</a></li>
+                        <li><a href="account.html">Личный кабинет</a></li>
+                        <li><a href="schedule.html" class="active">Расписание</a></li>
+                        <li><a href="competition.html">Конкурсы</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Мобильное меню -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Секция личного кабинета -->
+        <section class="account-section">
+            <div class="container">
+                <div class="account-layout">
+                    <!-- Боковая панель -->
+                    <aside class="account-sidebar">
+                        <div class="user-profile">
+                            <div class="user-avatar">
+                                <img src="media/images/user-avatar.jpg" alt="Аватар пользователя">
+                            </div>
+                            <div class="user-info">
+                                <h2 class="user-name">Иван Иванов</h2>
+                                <p class="user-email">ivan@example.com</p>
+                            </div>
+                        </div>
+
+                        <nav class="sidebar-nav">
+                            <ul>
+                                <li>
+                                    <a href="#booking-form" class="nav-link active">
+                                        <span class="nav-icon">📅</span>
+                                        Запись на конкурс
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#my-bookings" class="nav-link">
+                                        <span class="nav-icon">📋</span>
+                                        Мои записи
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#profile" class="nav-link">
+                                        <span class="nav-icon">👤</span>
+                                        Профиль
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#family" class="nav-link">
+                                        <span class="nav-icon">👨‍👩‍👧‍👦</span>
+                                        Моя семья
+                                    </a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </aside>
+
+                    <!-- Основной контент -->
+                    <div class="account-content">
+                        <!-- Форма записи на конкурс -->
+                        <div class="content-section active" id="booking-form">
+                            <div class="section-header">
+                                <h1>Запись на конкурс</h1>
+                                <p>Выберите конкурс и укажите детали участия</p>
+                            </div>
+
+                            <form class="booking-form" id="bookingForm">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="competition">Конкурс *</label>
+                                        <select id="competition" name="competition" required>
+                                            <option value="">Выберите конкурс</option>
+                                            <option value="family-photo">Семейная фотография: Лучший кадр</option>
+                                            <option value="cooking">Кулинарный поединок: Семейный рецепт</option>
+                                            <option value="art">Творческая мастерская: Семейный арт-объект</option>
+                                            <option value="talent">Талант-шоу: Семейные способности</option>
+                                            <option value="history">История семьи: Генеалогическое древо</option>
+                                            <option value="sports">Спортивные состязания: Семейная эстафета</option>
+                                            <option value="music">Музыкальный конкурс: Семейный ансамбль</option>
+                                            <option value="theater">Театральная постановка: Семейная сказка</option>
+                                        </select>
+                                        <div class="error-message" id="competitionError"></div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="bookingDate">Дата *</label>
+                                        <input type="date" id="bookingDate" name="bookingDate" 
+                                               min="2024-07-08" max="2024-07-08" value="2024-07-08" 
+                                               readonly required>
+                                        <div class="date-note">Мероприятие проходит 8 июля 2024 года</div>
+                                        <div class="error-message" id="dateError"></div>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="bookingTime">Время *</label>
+                                        <select id="bookingTime" name="bookingTime" required>
+                                            <option value="">Выберите время</option>
+                                            <option value="09:00">09:00 - 10:00</option>
+                                            <option value="10:00">10:00 - 11:00</option>
+                                            <option value="11:00">11:00 - 12:00</option>
+                                            <option value="12:00">12:00 - 13:00</option>
+                                            <option value="13:00">13:00 - 14:00</option>
+                                            <option value="14:00">14:00 - 15:00</option>
+                                            <option value="15:00">15:00 - 16:00</option>
+                                            <option value="16:00">16:00 - 17:00</option>
+                                            <option value="17:00">17:00 - 18:00</option>
+                                            <option value="18:00">18:00 - 19:00</option>
+                                            <option value="19:00">19:00 - 20:00</option>
+                                            <option value="20:00">20:00 - 21:00</option>
+                                        </select>
+                                        <div class="error-message" id="timeError"></div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="participants">Количество человек *</label>
+                                        <div class="participants-control">
+                                            <button type="button" class="participant-btn" id="decreaseParticipants">-</button>
+                                            <input type="number" id="participants" name="participants" 
+                                                   min="1" max="10" value="1" readonly>
+                                            <button type="button" class="participant-btn" id="increaseParticipants">+</button>
+                                        </div>
+                                        <div class="participants-note">От 1 до 10 человек</div>
+                                        <div class="error-message" id="participantsError"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Информация о выбранном конкурсе -->
+                                <div class="competition-info" id="competitionInfo" style="display: none;">
+                                    <h3>Информация о конкурсе</h3>
+                                    <div class="info-grid">
+                                        <div class="info-item">
+                                            <span class="info-label">Продолжительность:</span>
+                                            <span class="info-value" id="infoDuration">1 час</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Максимум участников:</span>
+                                            <span class="info-value" id="infoMaxParticipants">10 человек</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Место проведения:</span>
+                                            <span class="info-value" id="infoLocation">Главная сцена</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Необходимое:</span>
+                                            <span class="info-value" id="infoRequirements">Фотоаппарат</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="form-actions">
+                                    <button type="submit" class="btn btn-primary btn-large">
+                                        <span class="btn-icon">✓</span>
+                                        Записаться на конкурс
+                                    </button>
+                                </div>
+
+                                <!-- Сообщения о статусе -->
+                                <div class="form-messages">
+                                    <div class="success-message" id="successMessage" style="display: none;">
+                                        <span class="message-icon">✅</span>
+                                        <div class="message-content">
+                                            <strong>Запись успешно оформлена!</strong>
+                                            <p>Вы записаны на конкурс <span id="bookedCompetition"></span> 
+                                            на <span id="bookedTime"></span></p>
+                                        </div>
+                                    </div>
+                                    <div class="error-message general-error" id="generalError" style="display: none;">
+                                        <span class="message-icon">❌</span>
+                                        <div class="message-content">
+                                            <strong>Ошибка при записи</strong>
+                                            <p>Пожалуйста, проверьте введенные данные</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+
+                        <!-- Мои записи -->
+                        <div class="content-section" id="my-bookings">
+                            <div class="section-header">
+                                <h1>Мои записи</h1>
+                                <p>Управление вашими текущими и завершенными записями</p>
+                            </div>
+
+                            <div class="bookings-list">
+                                <div class="booking-card active">
+                                    <div class="booking-header">
+                                        <h3>Семейная фотография: Лучший кадр</h3>
+                                        <span class="booking-status status-confirmed">Подтверждено</span>
+                                    </div>
+                                    <div class="booking-details">
+                                        <div class="detail-item">
+                                            <span class="detail-label">Дата:</span>
+                                            <span class="detail-value">8 июля 2024</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Время:</span>
+                                            <span class="detail-value">14:00 - 15:00</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Участников:</span>
+                                            <span class="detail-value">4 человека</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Место:</span>
+                                            <span class="detail-value">Фотостудия A</span>
+                                        </div>
+                                    </div>
+                                    <div class="booking-actions">
+                                        <button class="btn btn-secondary btn-small">Отменить запись</button>
+                                        <button class="btn btn-outline btn-small">Изменить</button>
+                                    </div>
+                                </div>
+
+                                <div class="booking-card">
+                                    <div class="booking-header">
+                                        <h3>Кулинарный поединок: Семейный рецепт</h3>
+                                        <span class="booking-status status-pending">Ожидание</span>
+                                    </div>
+                                    <div class="booking-details">
+                                        <div class="detail-item">
+                                            <span class="detail-label">Дата:</span>
+                                            <span class="detail-value">8 июля 2024</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Время:</span>
+                                            <span class="detail-value">16:00 - 17:00</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Участников:</span>
+                                            <span class="detail-value">3 человека</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Место:</span>
+                                            <span class="detail-value">Кухня 2</span>
+                                        </div>
+                                    </div>
+                                    <div class="booking-actions">
+                                        <button class="btn btn-secondary btn-small">Отменить запись</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Профиль -->
+                        <div class="content-section" id="profile">
+                            <div class="section-header">
+                                <h1>Профиль</h1>
+                                <p>Управление вашими персональными данными</p>
+                            </div>
+                            <div class="profile-content">
+                                <p>Раздел в разработке...</p>
+                            </div>
+                        </div>
+
+                        <!-- Моя семья -->
+                        <div class="content-section" id="family">
+                            <div class="section-header">
+                                <h1>Моя семья</h1>
+                                <p>Управление информацией о членах семьи</p>
+                            </div>
+                            <div class="family-content">
+                                <p>Раздел в разработке...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-contacts">
+                    <a href="tel:+74842234567" class="contact-link">+7 (999) 999-99-99</a>
+                    <a href="mailto:family@cosmos.ru" class="contact-link">почта@почта</a>
+                </div>
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="../index.html">Главная</a></li>
+                        <li><a href="../index-light.html">Главная-светлая</a></li>
+                        <li><a href="registration.html">Регистрация</a></li>
+                        <li><a href="competition.html">Конкурс</a></li>
+                        <li><a href="account.html">Личный кабинет</a></li>
+                        <li><a href="404.html">Страница не найдена</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Моя семья – мой космос. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+</html>

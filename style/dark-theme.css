@@ -1,0 +1,84 @@
+/* Темная тема */
+.dark-theme {
+    --bg-primary: #1A1A2E;
+    --bg-secondary: #16213E;
+    --bg-tertiary: #0F3460;
+    --text-primary: #FFFFFF;
+    --text-secondary: #A0AEC0;
+    --accent-primary: #6C63FF;
+    --accent-secondary: #4A44C6;
+    --border-color: #2D3748;
+    --shadow-color: rgba(0, 0, 0, 0.5);
+}
+
+.dark-theme body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+.dark-theme .header {
+    background-color: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.dark-theme .nav-list a {
+    color: var(--text-primary);
+}
+
+.dark-theme .theme-toggle {
+    color: var(--text-primary);
+}
+
+.dark-theme .slide {
+    background: linear-gradient(135deg, var(--bg-secondary), var(--bg-tertiary));
+}
+
+.dark-theme .auth-form,
+.dark-theme .competition-card,
+.dark-theme .review-card {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+}
+
+.dark-theme .form-group input {
+    background-color: var(--bg-primary);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.dark-theme .form-group input:focus {
+    border-color: var(--accent-primary);
+}
+
+.dark-theme .footer {
+    background-color: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+.dark-theme .footer-bottom {
+    border-top-color: var(--border-color);
+}
+
+.dark-theme .search-form input {
+    background-color: var(--bg-primary);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.dark-theme .card-content p,
+.dark-theme .participants,
+.dark-theme .review-date {
+    color: var(--text-secondary);
+}
+
+.dark-theme .dot {
+    background-color: var(--text-secondary);
+}
+
+.dark-theme .dot.active {
+    background-color: var(--accent-primary);
+}
+
+.dark-theme .mobile-menu-btn span {
+    background-color: var(--text-primary);
+}

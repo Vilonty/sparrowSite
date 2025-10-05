@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ru" class="dark-theme">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Семейная фотография: Лучший кадр - Моя семья – мой космос</title>
+    <link rel="stylesheet" href="../style/mainstyle.css">
+    <link rel="stylesheet" href="../style/dark-theme.css">
+    <link rel="stylesheet" href="../style/competition.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Логотип -->
+                <div class="logo">
+                        <span>🌙</span>
+                    <span class="logo-text">Моя семья – мой космос</span>
+                </div>
+
+
+                <!-- Навигация -->
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="../index.html">Главная</a></li>
+                        <li><a href="registration.html">Регистрация</a></li>
+                        <li><a href="account.html">Личный кабинет</a></li>
+                        <li><a href="schedule.html" class="active">Расписание</a></li>
+                        <li><a href="competition.html">Конкурсы</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Мобильное меню -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Хлебные крошки -->
+        <section class="breadcrumbs-section">
+            <div class="container">
+                <nav class="breadcrumbs">
+                    <a href="index.html">Главная</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <a href="schedule.html">Конкурсы</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="current">Семейная фотография</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Основной контент конкурса -->
+        <section class="competition-details">
+            <div class="container">
+                <div class="competition-layout">
+                    <!-- Основная информация -->
+                    <div class="competition-main">
+                        <div class="competition-header">
+                            <h1 class="competition-title">Семейная фотография: Лучший кадр</h1>
+                            <div class="competition-meta">
+                                <span class="competition-category">Фотография</span>
+                                <span class="competition-date">8 июля 2024</span>
+                            </div>
+                        </div>
+
+                        <!-- Изображение конкурса -->
+                        <div class="competition-image">
+                            <img src="media/images/competition-main.jpg" alt="Семейная фотография конкурс" class="main-image">
+                            <div class="image-overlay">
+                                <button class="btn btn-primary" id="registerBtn">Записаться на конкурс</button>
+                            </div>
+                        </div>
+
+                        <!-- Описание конкурса -->
+                        <div class="competition-description">
+                            <h2>О конкурсе</h2>
+                            <p>Приглашаем все семьи принять участие в нашем традиционном конкурсе семейной фотографии! 
+                               Это прекрасная возможность запечатлеть самые теплые и искренние моменты вашей семейной жизни.</p>
+                            
+                            <h3>Что нужно сделать?</h3>
+                            <ul>
+                                <li>Создать уникальную семейную фотографию, отражающую вашу семейную историю</li>
+                                <li>Проявить творческий подход в композиции и идее</li>
+                                <li>Передать атмосферу любви и взаимопонимания в семье</li>
+                            </ul>
+
+                            <h3>Критерии оценки</h3>
+                            <div class="criteria-grid">
+                                <div class="criterion">
+                                    <span class="criterion-icon">🎨</span>
+                                    <div class="criterion-content">
+                                        <h4>Креативность</h4>
+                                        <p>Оригинальность идеи и творческий подход</p>
+                                    </div>
+                                </div>
+                                <div class="criterion">
+                                    <span class="criterion-icon">💝</span>
+                                    <div class="criterion-content">
+                                        <h4>Эмоции</h4>
+                                        <p>Искренность и передача семейных чувств</p>
+                                    </div>
+                                </div>
+                                <div class="criterion">
+                                    <span class="criterion-icon">📐</span>
+                                    <div class="criterion-content">
+                                        <h4>Композиция</h4>
+                                        <p>Гармоничное расположение элементов в кадре</p>
+                                    </div>
+                                </div>
+                                <div class="criterion">
+                                    <span class="criterion-icon">🌟</span>
+                                    <div class="criterion-content">
+                                        <h4>Техника</h4>
+                                        <p>Качество съемки и обработки фотографии</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h3>Призы</h3>
+                            <div class="prizes">
+                                <div class="prize-card">
+                                    <div class="prize-place">1 место</div>
+                                    <div class="prize-description">
+                                        <strong>Профессиональная фотосессия</strong>
+                                        <span>+ Сертификат в фотостудию на 5000₽</span>
+                                    </div>
+                                </div>
+                                <div class="prize-card">
+                                    <div class="prize-place">2 место</div>
+                                    <div class="prize-description">
+                                        <strong>Качественный фотоальбом</strong>
+                                        <span>+ Цифровая фоторамка</span>
+                                    </div>
+                                </div>
+                                <div class="prize-card">
+                                    <div class="prize-place">3 место</div>
+                                    <div class="prize-description">
+                                        <strong>Набор для семейного творчества</strong>
+                                        <span>+ Подарочный сертификат</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Боковая панель -->
+                    <aside class="competition-sidebar">
+                        <!-- Статистика -->
+                        <div class="stats-card">
+                            <h3>Статистика конкурса</h3>
+                            <div class="stats-grid">
+                                <div class="stat-item">
+                                    <div class="stat-icon">⭐</div>
+                                    <div class="stat-content">
+                                        <div class="stat-value">4.2/5</div>
+                                        <div class="stat-label">Рейтинг</div>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-icon">👥</div>
+                                    <div class="stat-content">
+                                        <div class="stat-value">127</div>
+                                        <div class="stat-label">Участников</div>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-icon">📅</div>
+                                    <div class="stat-content">
+                                        <div class="stat-value">23</div>
+                                        <div class="stat-label">До начала</div>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-icon">🏆</div>
+                                    <div class="stat-content">
+                                        <div class="stat-value">15</div>
+                                        <div class="stat-label">Призовых мест</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Рейтинг -->
+                        <div class="rating-card">
+                            <h3>Рейтинг конкурса</h3>
+                            <div class="rating-stars">
+                                <div class="stars-display">
+                                    <span class="star filled">★</span>
+                                    <span class="star filled">★</span>
+                                    <span class="star filled">★</span>
+                                    <span class="star filled">★</span>
+                                    <span class="star half">★</span>
+                                </div>
+                                <div class="rating-value">4.2 из 5</div>
+                            </div>
+                            <div class="rating-breakdown">
+                                <div class="rating-bar">
+                                    <span class="bar-label">5 звезд</span>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 45%"></div>
+                                    </div>
+                                    <span class="bar-value">45%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span class="bar-label">4 звезды</span>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 30%"></div>
+                                    </div>
+                                    <span class="bar-value">30%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span class="bar-label">3 звезды</span>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 15%"></div>
+                                    </div>
+                                    <span class="bar-value">15%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span class="bar-label">2 звезды</span>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 7%"></div>
+                                    </div>
+                                    <span class="bar-value">7%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span class="bar-label">1 звезда</span>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 3%"></div>
+                                    </div>
+                                    <span class="bar-value">3%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Детали участия -->
+                        <div class="details-card">
+                            <h3>Детали участия</h3>
+                            <div class="details-list">
+                                <div class="detail-item">
+                                    <span class="detail-icon">📅</span>
+                                    <div class="detail-content">
+                                        <strong>Дата проведения</strong>
+                                        <span>8 июля 2024</span>
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">⏰</span>
+                                    <div class="detail-content">
+                                        <strong>Время</strong>
+                                        <span>14:00 - 16:00</span>
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">📍</span>
+                                    <div class="detail-content">
+                                        <strong>Место</strong>
+                                        <span>Фотостудия "Семейный уголок"</span>
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">👥</span>
+                                    <div class="detail-content">
+                                        <strong>Участников</strong>
+                                        <span>До 10 человек в команде</span>
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">💰</span>
+                                    <div class="detail-content">
+                                        <strong>Взнос</strong>
+                                        <span>Бесплатно</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Кнопка записи -->
+                        <div class="action-card">
+                            <button class="btn btn-primary btn-large btn-full" id="sidebarRegisterBtn">
+                                Записаться на конкурс
+                            </button>
+                            <p class="action-note">Осталось 15 свободных мест</p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Дополнительные секции -->
+        <section class="competition-gallery">
+            <div class="container">
+                <h2>Галерея прошлых работ</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="media/images/gallery1.jpg" alt="Работа участников 2023">
+                        <div class="gallery-overlay">
+                            <span>Победитель 2023</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="media/images/gallery2.jpg" alt="Работа участников 2023">
+                        <div class="gallery-overlay">
+                            <span>2 место 2023</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="media/images/gallery3.jpg" alt="Работа участников 2023">
+                        <div class="gallery-overlay">
+                            <span>3 место 2023</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="media/images/gallery4.jpg" alt="Работа участников 2023">
+                        <div class="gallery-overlay">
+                            <span>Приз зрительских симпатий</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок для печати (скрыт по умолчанию) -->
+        <div class="print-only">
+            <div class="print-competition">
+                <h1 class="print-title">Семейная фотография: Лучший кадр</h1>
+                <div class="print-image">
+                    <img src="media/images/competition-main.jpg" alt="Семейная фотография конкурс">
+                </div>
+                <div class="print-review">
+                    <h2>Отзыв участника</h2>
+                    <div class="review-content">
+                        <p>"Участие в этом конкурсе подарило нашей семье незабываемые моменты! 
+                           Мы не только создали прекрасные фотографии, но и стали еще closer как семья. 
+                           Организация на высшем уровне, атмосфера была очень теплой и дружелюбной."</p>
+                        <div class="review-author">
+                            <strong>Семья Ивановых</strong>
+                            <span>Участники конкурса 2023</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-contacts">
+                    <a href="tel:+74842234567" class="contact-link">+7 (999) 999-99-99</a>
+                    <a href="mailto:family@cosmos.ru" class="contact-link">почта@почта</a>
+                </div>
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="../index.html">Главная</a></li>
+                        <li><a href="../index-light.html">Главная-светлая</a></li>
+                        <li><a href="registration.html">Регистрация</a></li>
+                        <li><a href="competition.html">Конкурс</a></li>
+                        <li><a href="account.html">Личный кабинет</a></li>
+                        <li><a href="404.html">Страница не найдена</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Моя семья – мой космос. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ru" class="dark-theme">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя семья – мой космос</title>
+    <link rel="stylesheet" href="style/mainstyle.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Логотип -->
+                <div class="logo">
+                        <span>🌙</span>
+                    <span class="logo-text">Моя семья – мой космос</span>
+                </div>
+
+                <!-- Навигация -->
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="pages/registration.html">Регистрация</a></li>
+                        <li><a href="#auth-section">Авторизация</a></li>
+                        <li><a href="pages/account.html">Личный кабинет</a></li>
+                        <li><a href="#about-section">О нас</a></li>
+                        <li><a href="#competitions-section">Конкурсы</a></li>
+                        <li><a href="#search-section">Поиск</a></li>
+                        <li><a href="#footer">Контакты</a></li>
+                    </ul>
+                </nav>
+
+                <button class="theme-toggle" id="themeToggle">
+                        <span class="theme-icon">T</span>
+                </button>
+                
+
+                <!-- Мобильное меню -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Слайдер популярных конкурсов -->
+        <section class="hero-slider">
+            <div class="container">
+                <h2 class="section-title">Популярные конкурсы</h2>
+                <div class="slider-container">
+                    <div class="slide active">
+                        <div class="slide-content">
+                            <div class="slide-image">
+                                <img src="media/images/competition1.jpg" alt="Семейный творческий конкурс">
+                            </div>
+                            <div class="slide-info">
+                                <h3>Семейный творческий конкурс</h3>
+                                <p>Создайте уникальную семейную поделку и выиграйте призы!</p>
+                                <div class="rating">
+                                    <div class="stars">
+                                        <span class="star filled">★</span>
+                                        <span class="star filled">★</span>
+                                        <span class="star filled">★</span>
+                                        <span class="star filled">★</span>
+                                        <span class="star">★</span>
+                                    </div>
+                                    <span class="rating-value">4.2/5</span>
+                                </div>
+                                <a href="competition.html" class="btn btn-primary">Подробнее</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-prev">‹</button>
+                    <div class="slider-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="slider-next">›</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма авторизации -->
+        <section class="auth-section" id="auth-section">
+            <div class="container">
+                <div class="auth-form">
+                    <h2>Вход в личный кабинет</h2>
+                    <form>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Пароль</label>
+                            <input type="password" id="password" name="password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Войти</button>
+                        <a href="#" class="forgot-password">Забыли пароль?</a>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция "О нас" -->
+        <section class="about-section" id="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>О нас</h2>
+                        <p>Мы - команда энтузиастов, которая верит, что семья - это маленькая вселенная, полная любви, тепла и взаимопонимания. Наша миссия - укреплять семейные связи через творческие конкурсы и совместные мероприятия.</p>
+                        <p>С 2015 года мы организуем семейные конкурсы, которые помогают раскрыть творческий потенциал каждой семьи и создать незабываемые воспоминания.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="media/images/about.jpg" alt="Наша команда">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Приветствие от организаторов -->
+        <section class="greeting-section">
+            <div class="container">
+                <h2>Приветствие от организаторов</h2>
+                <div class="video-container">
+                    <video controls poster="media/images/video-poster.jpg">
+                        <source src="media/video/hello.mp4" type="video/mp4">
+                        Ваш браузер не поддерживает видео.
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция "Конкурсы" -->
+        <section class="competitions-section" id="competitions-section">
+            <div class="container">
+                <h2>Наши конкурсы</h2>
+                <div class="competitions-grid">
+                    <!-- Карточка конкурса 1 -->
+                    <div class="competition-card">
+                        <div class="card-image">
+                            <img src="media/images/comp1.jpg" alt="Семейная фотография">
+                        </div>
+                        <div class="card-content">
+                            <h3>Лучшая семейная фотография</h3>
+                            <p>Поделитесь вашими лучшими семейными моментами</p>
+                            <div class="card-stats">
+                                <span class="participants">127 участников</span>
+                                <div class="rating">
+                                    <span class="stars">★★★★☆</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-secondary">Записаться</a>
+                        </div>
+                    </div>
+
+                    <!-- Карточка конкурса 2 -->
+                    <div class="competition-card">
+                        <div class="card-image">
+                            <img src="media/images/comp2.jpg" alt="Семейная кулинария">
+                        </div>
+                        <div class="card-content">
+                            <h3>Семейная кулинария</h3>
+                            <p>Приготовьте блюдо вместе всей семьей</p>
+                            <div class="card-stats">
+                                <span class="participants">89 участников</span>
+                                <div class="rating">
+                                    <span class="stars">★★★★★</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-secondary">Записаться</a>
+                        </div>
+                    </div>
+
+                    <!-- Карточка конкурса 3 -->
+                    <div class="competition-card">
+                        <div class="card-image">
+                            <img src="media/images/comp3.jpg" alt="Творческая мастерская">
+                        </div>
+                        <div class="card-content">
+                            <h3>Творческая мастерская</h3>
+                            <p>Создайте арт-объект всей семьей</p>
+                            <div class="card-stats">
+                                <span class="participants">156 участников</span>
+                                <div class="rating">
+                                    <span class="stars">★★★☆☆</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-secondary">Записаться</a>
+                        </div>
+                    </div>
+
+                    <!-- Карточка конкурса 4 -->
+                    <div class="competition-card">
+                        <div class="card-image">
+                            <img src="media/images/comp4.jpg" alt="Семейный талант">
+                        </div>
+                        <div class="card-content">
+                            <h3>Семейный талант</h3>
+                            <p>Покажите ваши творческие способности</p>
+                            <div class="card-stats">
+                                <span class="participants">203 участника</span>
+                                <div class="rating">
+                                    <span class="stars">★★★★☆</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-secondary">Записаться</a>
+                        </div>
+                    </div>
+
+                    <!-- Карточка конкурса 5 -->
+                    <div class="competition-card">
+                        <div class="card-image">
+                            <img src="media/images/comp5.jpg" alt="История семьи">
+                        </div>
+                        <div class="card-content">
+                            <h3>История семьи</h3>
+                            <p>Расскажите уникальную историю вашей семьи</p>
+                            <div class="card-stats">
+                                <span class="participants">74 участника</span>
+                                <div class="rating">
+                                    <span class="stars">★★★★★</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-secondary">Записаться</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Поиск конкурсов -->
+        <section class="search-section" id="search-section">
+            <div class="container">
+                <div class="search-container">
+                    <h2>Поиск конкурсов</h2>
+                    <div class="search-form">
+                        <input type="text" placeholder="Введите название или описание конкурса..." list="suggestions">
+                        <datalist id="suggestions">
+                            <option value="Семейная фотография">
+                            <option value="Кулинария">
+                            <option value="Творчество">
+                            <option value="Таланты">
+                            <option value="История">
+                        </datalist>
+                        <button type="submit" class="btn btn-primary">Поиск</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Отзывы -->
+        <section class="reviews-section">
+            <div class="container">
+                <h2>Отзывы участников</h2>
+                <div class="reviews-slider">
+                    <div class="review-card active">
+                        <div class="review-header">
+                            <img src="media/images/user1.jpg" alt="Мария Иванова" class="review-avatar">
+                            <div class="review-author">
+                                <h4>Мария Иванова</h4>
+                                <span class="review-date">15.06.2024</span>
+                            </div>
+                        </div>
+                        <p class="review-text">"Участие в конкурсе сплотило нашу семью! Дети были в восторге от творческого процесса."</p>
+                        <a href="competition.html" class="review-link">Посмотреть конкурс</a>
+                    </div>
+                    
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="media/images/user2.jpg" alt="Алексей Петров" class="review-avatar">
+                            <div class="review-author">
+                                <h4>Алексей Петров</h4>
+                                <span class="review-date">10.06.2024</span>
+                            </div>
+                        </div>
+                        <p class="review-text">"Отличная организация! Все было продумано до мелочей. Обязательно будем участвовать снова."</p>
+                        <a href="competition.html" class="review-link">Посмотреть конкурс</a>
+                    </div>
+                </div>
+                <div class="slider-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма подписки -->
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-form">
+                    <h2>Подпишитесь на новости</h2>
+                    <form class="subscription-form">
+                        <div class="form-group">
+                            <input type="email" placeholder="Введите ваш email" required>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="consent" required>
+                            <label for="consent">Согласен на обработку персональных данных</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-contacts">
+                    <a href="tel:+74842234567" class="contact-link">+7 (999) 999-99-99</a>
+                    <a href="mailto:family@cosmos.ru" class="contact-link">почта@почта</a>
+                </div>
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="index-light.html">Главная-светлая</a></li>
+                        <li><a href="pages/registration.html">Регистрация</a></li>
+                        <li><a href="pages/competition.html">Конкурс</a></li>
+                        <li><a href="pages/account.html">Личный кабинет</a></li>
+                        <li><a href="pages/404.html">Страница не найдена</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Моя семья – мой космос. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

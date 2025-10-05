@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru" class="dark-theme">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Расписание конкурсов - Моя семья – мой космос</title>
+    <link rel="stylesheet" href="../style/mainstyle.css">
+    <link rel="stylesheet" href="../style/dark-theme.css">
+    <link rel="stylesheet" href="../style/schedule.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Логотип -->
+                <div class="logo">
+                        <span>🌙</span>
+                    <span class="logo-text">Моя семья – мой космос</span>
+                </div>
+
+
+                <!-- Навигация -->
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="../index.html">Главная</a></li>
+                        <li><a href="registration.html">Регистрация</a></li>
+                        <li><a href="account.html">Личный кабинет</a></li>
+                        <li><a href="schedule.html" class="active">Расписание</a></li>
+                        <li><a href="competition.html">Конкурсы</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Мобильное меню -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Секция расписания -->
+        <section class="schedule-section">
+            <div class="container">
+                <div class="schedule-header">
+                    <h1 class="section-title">Расписание конкурсов</h1>
+                    <p class="schedule-subtitle">8 июля 2024 года</p>
+                    
+                    <!-- Легенда -->
+                    <div class="schedule-legend">
+                        <div class="legend-item">
+                            <div class="legend-color available"></div>
+                            <span>Свободные места</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color few-available"></div>
+                            <span>Мало мест</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color full"></div>
+                            <span>Мест нет</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Десктопная версия таблицы -->
+                <div class="schedule-table-desktop">
+                    <div class="table-container">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th class="competition-header">Конкурсы / Время</th>
+                                    <th>9:00-10:00</th>
+                                    <th>10:00-11:00</th>
+                                    <th>11:00-12:00</th>
+                                    <th>12:00-13:00</th>
+                                    <th>13:00-14:00</th>
+                                    <th>14:00-15:00</th>
+                                    <th>15:00-16:00</th>
+                                    <th>16:00-17:00</th>
+                                    <th>17:00-18:00</th>
+                                    <th>18:00-19:00</th>
+                                    <th>19:00-20:00</th>
+                                    <th>20:00-21:00</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Строки будут сгенерированы JavaScript -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Мобильная версия расписания -->
+                <div class="schedule-mobile">
+                    <div class="mobile-schedule-container">
+                        <!-- Блоки будут сгенерированы JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Статистика -->
+                <div class="schedule-stats">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-number" id="totalCompetitions">12</div>
+                            <div class="stat-label">Всего конкурсов</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" id="totalSlots">84</div>
+                            <div class="stat-label">Всего слотов</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" id="availableSlots">42</div>
+                            <div class="stat-label">Свободных слотов</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" id="completionRate">50%</div>
+                            <div class="stat-label">Заполненность</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-contacts">
+                    <a href="tel:+74842234567" class="contact-link">+7 (999) 999-99-99</a>
+                    <a href="mailto:family@cosmos.ru" class="contact-link">почта@почта</a>
+                </div>
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="../index.html">Главная</a></li>
+                        <li><a href="../index-light.html">Главная-светлая</a></li>
+                        <li><a href="registration.html">Регистрация</a></li>
+                        <li><a href="competition.html">Конкурс</a></li>
+                        <li><a href="account.html">Личный кабинет</a></li>
+                        <li><a href="404.html">Страница не найдена</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Моя семья – мой космос. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru" class="dark-theme">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - Моя семья – мой космос</title>
+    <link rel="stylesheet" href="../style/mainstyle.css">
+    <link rel="stylesheet" href="../style/dark-theme.css">
+    <link rel="stylesheet" href="../style/register.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Логотип -->
+                <div class="logo">
+                        <span>🌙</span>
+                    <span class="logo-text">Моя семья – мой космос</span>
+                </div>
+
+
+                <!-- Навигация -->
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="../index.html">Главная</a></li>
+                        <li><a href="registration.html">Регистрация</a></li>
+                        <li><a href="account.html">Личный кабинет</a></li>
+                        <li><a href="schedule.html" class="active">Расписание</a></li>
+                        <li><a href="competition.html">Конкурсы</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Мобильное меню -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Секция регистрации -->
+        <section class="registration-section">
+            <div class="container">
+                <div class="registration-container">
+                    <h1 class="section-title">Регистрация на сайте</h1>
+                    
+                    <form class="registration-form" id="registrationForm">
+                        <!-- Основная информация -->
+                        <div class="form-section">
+                            <h2 class="form-section-title">
+                                <span class="section-icon">👤</span>
+                                Основная информация
+                            </h2>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email *</label>
+                                    <input type="email" id="email" name="email" required 
+                                           placeholder="example@mail.ru">
+                                    <div class="error-message" id="emailError"></div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="firstName">Имя *</label>
+                                    <input type="text" id="firstName" name="firstName" required 
+                                           placeholder="Введите ваше имя">
+                                    <div class="error-message" id="firstNameError"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="lastName">Фамилия *</label>
+                                    <input type="text" id="lastName" name="lastName" required 
+                                           placeholder="Введите вашу фамилию">
+                                    <div class="error-message" id="lastNameError"></div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="age">Возраст *</label>
+                                    <div class="age-inputs">
+                                        <input type="number" id="age" name="age" min="1" max="120" 
+                                               placeholder="Возраст" required>
+                                        <span class="age-separator">или</span>
+                                        <input type="date" id="birthDate" name="birthDate">
+                                    </div>
+                                    <div class="error-message" id="ageError"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Пол *</label>
+                                <div class="radio-group">
+                                    <label class="radio-option">
+                                        <input type="radio" name="gender" value="male" required>
+                                        <span>Мужской</span>
+                                    </label>
+                                    <label class="radio-option">
+                                        <input type="radio" name="gender" value="female" required>
+                                        <span>Женский</span>
+                                    </label>
+                                </div>
+                                <div class="error-message" id="genderError"></div>
+                            </div>
+                        </div>
+
+                        <!-- Безопасность -->
+                        <div class="form-section">
+                            <h2 class="form-section-title">
+                                <span class="section-icon">🔒</span>
+                                Безопасность
+                            </h2>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="password">Пароль *</label>
+                                    <input type="password" id="password" name="password" required 
+                                           placeholder="Не менее 8 символов">
+                                    <div class="error-message" id="passwordError"></div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="confirmPassword">Повтор пароля *</label>
+                                    <input type="password" id="confirmPassword" name="confirmPassword" required 
+                                           placeholder="Повторите пароль">
+                                    <div class="error-message" id="confirmPasswordError"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Семейная фотография -->
+                        <div class="form-section">
+                            <h2 class="form-section-title">
+                                <span class="section-icon">📷</span>
+                                Семейная фотография
+                            </h2>
+                            
+                            <div class="form-group full-width">
+                                <label for="familyPhoto">Загрузите семейную фотографию *</label>
+                                <div class="file-upload" id="fileUploadArea">
+                                    <div class="file-upload-icon">📁</div>
+                                    <div class="file-upload-text">
+                                        <strong>Нажмите для загрузки фотографии</strong><br>
+                                        или перетащите файл сюда
+                                    </div>
+                                    <input type="file" id="familyPhoto" name="familyPhoto" accept="image/*" required>
+                                </div>
+                                <div class="file-preview" id="filePreview"></div>
+                                <div class="error-message" id="photoError"></div>
+                            </div>
+                        </div>
+
+                        <!-- Члены семьи -->
+                        <div class="form-section">
+                            <h2 class="form-section-title">
+                                <span class="section-icon">👨‍👩‍👧‍👦</span>
+                                Члены семьи
+                                <button type="button" class="btn-add-member" id="addMemberBtn">
+                                    + Добавить члена семьи
+                                </button>
+                            </h2>
+                            
+                            <div class="family-members" id="familyMembers">
+                                <!-- Пример члена семьи -->
+                                <div class="family-member">
+                                    <div class="member-header">
+                                        <h3>Член семьи #1</h3>
+                                        <button type="button" class="btn-remove-member">✕</button>
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label>Фамилия</label>
+                                            <input type="text" name="memberLastName[]" 
+                                                   placeholder="Фамилия члена семьи">
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Имя</label>
+                                            <input type="text" name="memberFirstName[]" 
+                                                   placeholder="Имя члена семьи">
+                                        </div>
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label>Возраст</label>
+                                            <input type="number" name="memberAge[]" min="1" max="120" 
+                                                   placeholder="Возраст">
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Пол</label>
+                                            <select name="memberGender[]">
+                                                <option value="">Выберите пол</option>
+                                                <option value="male">Мужской</option>
+                                                <option value="female">Женский</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Согласие -->
+                        <div class="form-section">
+                            <div class="form-group full-width">
+                                <div class="checkbox-group consent-group">
+                                    <input type="checkbox" id="consent" name="consent" required>
+                                    <label for="consent">
+                                        Я согласен на обработку моих персональных данных *
+                                    </label>
+                                </div>
+                                <div class="error-message" id="consentError"></div>
+                            </div>
+                        </div>
+
+                        <!-- Кнопки -->
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-large">
+                                Зарегистрироваться
+                            </button>
+                            <div class="form-links">
+                                <p>Уже есть аккаунт? <a href="index.html#auth-section">Войдите</a></p>
+                            </div>
+                        </div>
+
+                        <!-- Сообщения о статусе -->
+                        <div class="form-messages">
+                            <div class="success-message" id="successMessage" style="display: none;">
+                                ✅ Регистрация прошла успешно!
+                            </div>
+                            <div class="error-message general-error" id="generalError" style="display: none;">
+                                ❌ Произошла ошибка при регистрации
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-contacts">
+                    <a href="tel:+74842234567" class="contact-link">+7 (999) 999-99-99</a>
+                    <a href="mailto:family@cosmos.ru" class="contact-link">почта@почта</a>
+                </div>
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="../index.html">Главная</a></li>
+                        <li><a href="../index-light.html">Главная-светлая</a></li>
+                        <li><a href="registration.html">Регистрация</a></li>
+                        <li><a href="competition.html">Конкурс</a></li>
+                        <li><a href="account.html">Личный кабинет</a></li>
+                        <li><a href="404.html">Страница не найдена</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Моя семья – мой космос. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
